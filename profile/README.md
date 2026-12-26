@@ -27,7 +27,7 @@
 
 | Project | Description | Developer |
 | :--- | :--- | :--- |
-| **[Defence-AI](https://github.com/Defence-Sell-Bazar/Defence-AI)** | Custom AI application & automation core | 🚧 In DSB Admin  |
+| **[Defence-AI](https://github.com/Defence-Sell-Bazar/Defence-AI)** | AI assistant & automation core | 🚧 In DSB Admin  |
 
 ---
 
@@ -41,3 +41,4 @@ We strictly keep all community member data, contact lists, API keys, and payment
 
 - **Facebook Page:** [Defence Sell Bazar]
 - { https://www.facebook.com/profile.php?id=61596670656121 }
+- https://github.com/Defence-Sell-Bazar/Defence-AI
