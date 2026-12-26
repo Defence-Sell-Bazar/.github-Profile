@@ -40,4 +40,4 @@ We strictly keep all community member data, contact lists, API keys, and payment
 ### 📬 Connect With Us
 
 - **Facebook Page:** [Defence Sell Bazar]
-- {https://www.facebook.com/profile.php?id=61596670656121}
+- { https://www.facebook.com/profile.php?id=61596670656121 }
